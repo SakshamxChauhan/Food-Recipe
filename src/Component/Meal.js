@@ -8,7 +8,7 @@ const Meal = ({detail}) => {
         {!detail ? "" : detail.map((curr)=>{
             return (
                 <div className='mealImg'>
-                    <img src={curr.strMealThumb}/>
+                    <img src={curr.strMealThumb} alt="Noimg"/>
                     <p>{curr.strMeal}</p>
                     <p>{curr.strCategory}</p>
                     <p>{curr.strArea}</p>
